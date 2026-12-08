@@ -1,5 +1,4 @@
-# Ranked queue 2026-12-07  (3 postings at fit >= 60%)
+# Ranked queue 2026-12-08  (2 postings at fit >= 60%)
 
-1. **74** fit 86% · core · MetaMask · Product Designer, Money · remote-global · 6d · https://weworkremotely.com/remote-jobs/metamask-product-designer-money?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs
-2. **73** fit 67% · core · vonage · UX Designer · relocate · 0d · https://job-boards.greenhouse.io/vonage/jobs/8940901002  _check visa sponsorship_
-3. **71** fit 63% · core · prelude · Freelance Product Designer · relocate · 0d · https://jobs.ashbyhq.com/prelude/66818bd0-e25c-4592-a5c2-ac36530087fd  _check visa sponsorship; asks 3+ yrs_
+1. **84** fit 83% · core · Intermedia · Product Designer - Integrations & Flow Studios · remote-region · 1d · https://remoteOK.com/remote-jobs/remote-product-designer-integrations-flow-studios-intermedia-1138705
+2. **77** fit 72% · core · Pavago · Product Designer · remote-region · 0d · https://himalayas.app/companies/pavago/jobs/product-designer-7278711223?utm_source=api  _asks 2+ yrs_
