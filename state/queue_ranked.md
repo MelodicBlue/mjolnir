@@ -1,8 +1,9 @@
-# Ranked queue 2026-12-28  (6 postings at fit >= 60%)
+# Ranked queue 2026-12-29  (7 postings at fit >= 60%)
 
-1. **80** fit 71% · junior · Revolut · Graduate Programme 2027: Product Designer · relocate · 0d · https://www.linkedin.com/jobs/view/4418844131  _check visa sponsorship_
-2. **76** fit 71% · junior · Yoti · Junior - Mid Product Designer · relocate · 0d · https://www.linkedin.com/jobs/view/4505569342  _check visa sponsorship_
-3. **73** fit 67% · core · Jungle Design Industries · Product Designer UX/UI · relocate · 0d · https://www.linkedin.com/jobs/view/4506694411  _check visa sponsorship_
-4. **73** fit 67% · core · Pihlajalinna · Product Designer, digitaaliset palvelut · relocate · 0d · https://www.linkedin.com/jobs/view/4505582473  _check visa sponsorship_
-5. **73** fit 67% · core · Analog · Product Designer · relocate · 0d · https://www.linkedin.com/jobs/view/4484649591  _check visa sponsorship_
-6. **73** fit 67% · core · Global Datum BPO · UX Designer / Especialista en Usabilidad · relocate · 0d · https://www.linkedin.com/jobs/view/4506695973  _check visa sponsorship; Easy Apply only: find company site_
+1. **80** fit 71% · junior · Revolut · Graduate Programme 2027: Product Designer · relocate · 1d · https://www.linkedin.com/jobs/view/4418834466  _check visa sponsorship_
+2. **73** fit 67% · core · Pihlajalinna · Product Designer, digitaaliset palvelut · relocate · 1d · https://www.linkedin.com/jobs/view/4505582473  _check visa sponsorship_
+3. **73** fit 67% · core · Mercadona Tech · Product Designer - Design Systems · relocate · 1d · https://www.linkedin.com/jobs/view/4494531099  _check visa sponsorship_
+4. **73** fit 67% · core · IONOS · UX Designer (w/m/d) Website · relocate · 0d · https://www.linkedin.com/jobs/view/4505082708  _check visa sponsorship_
+5. **73** fit 67% · core · Airbus Protect · Airbus Protect - Ingénieur Conception UI / IHM Drone - (All Gender) · relocate · 0d · https://www.linkedin.com/jobs/view/4502769908  _check visa sponsorship_
+6. **73** fit 67% · core · Talemexa · UX/UI Designer · relocate · 0d · https://www.linkedin.com/jobs/view/4506211121  _check visa sponsorship_
+7. **73** fit 67% · core · Smile · UX / Product Designer e-commerce (H/F) · relocate · 1d · https://www.linkedin.com/jobs/view/4498413520  _check visa sponsorship; Easy Apply only: find company site_
